@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "videocarousel-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/videocarousel/VideocarouselWebPart.js",
+          "manifest": "./src/webparts/videocarousel/VideocarouselWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "VideocarouselWebPartStrings": "lib/webparts/videocarousel/loc/{locale}.js",
+    "PropertyControlStrings": "node_modules/@pnp/spfx-property-controls/lib/loc/{locale}.js"
+  }
+}
